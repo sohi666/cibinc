@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cargo Swing - free crane puzzle for iPhone and Android</title>
+    <meta name="description" content="Swing, stack and ship: a free crane-loading puzzle across ten world ports. For iPhone and Android.">
+    <!-- link previews (Instagram, Messages, WhatsApp) -->
+    <meta property="og:title" content="Cargo Swing">
+    <meta property="og:description" content="Swing, stack and ship: a free crane-loading puzzle across ten world ports.">
+    <meta property="og:image" content="https://cibinc.ca/cargoswing/icon.png">
+    <meta property="og:url" content="https://cibinc.ca/cargoswing/">
+    <meta property="og:type" content="website">
+    <meta name="apple-itunes-app" content="app-id=6833259447">
+    <link rel="canonical" href="https://cibinc.ca/cargoswing/">
+    <style>
+        :root { --bg: #0f1a2b; --fg: #f3f6fa; --soft: #b8c4d4; --gold: #ffb547; --card: #182740; }
+        * { box-sizing: border-box; }
+        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+               background: var(--bg); color: var(--fg); font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+               padding: 24px max(16px, env(safe-area-inset-right)) 24px max(16px, env(safe-area-inset-left)); }
+        main { max-width: 420px; width: 100%; text-align: center; background: var(--card); border-radius: 22px; padding: 32px 24px; }
+        img { width: 112px; height: 112px; border-radius: 24px; }
+        h1 { margin: 16px 0 4px; font-size: 30px; }
+        p { margin: 0 0 22px; color: var(--soft); }
+        a.store { display: block; margin: 12px 0; padding: 14px 18px; border-radius: 14px; background: var(--gold);
+                  color: #1b1404; font-weight: 700; text-decoration: none; }
+        a.more { color: var(--soft); font-size: 15px; }
+    </style>
+    <script>
+        // iPhones and iPads go to the App Store, Android phones to Google Play; anything else
+        // (a computer) sees both buttons. The page works without this script too.
+        (function () {
+            var ua = navigator.userAgent || "";
+            var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+            var android = /Android/.test(ua);
+            if (ios) location.replace("https://apps.apple.com/app/id6833259447");
+            else if (android) location.replace("https://play.google.com/store/apps/details?id=com.behtoyi.cargoswing");
+        })();
+    </script>
+</head>
+<body>
+    <main>
+        <img src="icon.png" alt="Cargo Swing">
+        <h1>Cargo Swing</h1>
+        <p id="tag">Swing, stack and ship: a free crane puzzle across ten world ports.</p>
+        <a class="store" href="https://apps.apple.com/app/id6833259447" id="ios">Download on the App Store</a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.behtoyi.cargoswing" id="android">Get it on Google Play</a>
+        <a class="more" href="https://sohi666.github.io/dodo-info/cargo-swing/" id="more">About the game</a>
+    </main>
+    <script>
+        if ((navigator.language || "").toLowerCase().indexOf("fr") === 0) {
+            document.documentElement.lang = "fr";
+            document.getElementById("tag").textContent = "Balance, empile et expédie : un casse-tête de grue gratuit dans dix ports du monde.";
+            document.getElementById("ios").textContent = "Télécharger dans l’App Store";
+            document.getElementById("android").textContent = "Disponible sur Google Play";
+            document.getElementById("more").textContent = "À propos du jeu";
+            document.getElementById("more").href = "https://sohi666.github.io/dodo-info/cargo-swing/fr/";
+        }
+    </script>
+</body>
+</html>
